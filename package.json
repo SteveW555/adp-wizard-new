@@ -1,0 +1,14 @@
+{
+    "name": "wizard-root",
+    "private": true,
+    "workspaces": [
+        "app"
+    ],
+    "scripts": {
+        "dev": "npm run dev --prefix app",
+        "build": "npm run build --prefix app",
+        "preview": "npm run preview --prefix app",
+        "lint": "npm run lint --prefix app",
+        "install-app": "npm install --prefix app"
+    }
+}
